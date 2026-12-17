@@ -1,44 +1,31 @@
-<!doctype html>
-<html lang="en">
+
+<!DOCTYPE html>
+<html lang="fa">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="theme-color" content="#111827">
-  <title>City Chase — Arcade Driving</title>
-  <link rel="stylesheet" href="./style.css">
+  <title>City Chase 3D</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div id="game"></div>
-  <div class="hud">
-    <div class="topline">
-      <div class="stat"><span class="small">SCORE</span><strong id="score">0</strong></div>
-      <div class="stat"><span class="small">COINS</span><strong id="coins">0</strong></div>
-      <div class="stat"><span class="small">SPEED</span><strong><span id="speed">0</span><span class="unit"> km/h</span></strong></div>
-    </div>
-    <div class="mission">
-      <span>POLICE HEAT</span>
-      <div class="heatbar"><i id="heat"></i></div>
-    </div>
-  </div>
-  <div id="message" class="message">
+  <header class="hud">
+    <div>🏁 <span id="score">0</span></div>
+    <div>🪙 <span id="coins">0</span></div>
+    <button id="pauseBtn">Ⅱ</button>
+  </header>
+  <section id="overlay" class="overlay">
     <div class="panel">
-      <p class="eyebrow">LOW-POLY ARCADE DRIVER</p>
-      <h1 id="message-title">CITY CHASE</h1>
-      <p id="message-copy">Dodge traffic, collect coins and escape the police.</p>
-      <button id="start">START DRIVING</button>
-      <p class="hint">Keyboard: A / D or ← / → · W / ↑ accelerate · S / ↓ brake</p>
+      <h1>CITY CHASE 3D</h1>
+      <p id="message">از پلیس فرار کن و سکه جمع کن!</p>
+      <button id="startBtn">شروع بازی</button>
     </div>
-  </div>
-  <div class="touch-controls" aria-label="Touch controls">
-    <div class="steer">
-      <button data-control="left" aria-label="Steer left">◀</button>
-      <button data-control="right" aria-label="Steer right">▶</button>
-    </div>
-    <div class="pedals">
-      <button data-control="brake" aria-label="Brake">BRAKE</button>
-      <button data-control="gas" aria-label="Accelerate">GAS</button>
-    </div>
-  </div>
-  <script type="module" src="./game.js"></script>
+  </section>
+  <nav class="controls">
+    <button id="leftBtn">◀</button>
+    <button id="brakeBtn">ترمز</button>
+    <button id="rightBtn">▶</button>
+  </nav>
+  <script type="module" src="game.js"></script>
 </body>
 </html>
